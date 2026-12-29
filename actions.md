@@ -62,7 +62,10 @@ Added `PROJECT_OVERVIEW.txt` (using `# PLACEHOLDER:` comment lines to comply wit
 ## 3. Validation & Git Status
 
 - **Validation command:** `python3 scripts/validate_context.py`
-  - **Result:** `Checked 1350 mirror placeholders, required paths, workspace layout and document links.` -> `VERDICT: PASS`
-- **Local commit created (not pushed):**
+  - **Initial commit (`6c0efd7`):** `Checked 1350 mirror placeholders, required paths, workspace layout and document links.` -> `VERDICT: PASS`
+  - **Full directory expansion:** Expanded all remaining non-dependency/non-git subdirectories (removing depth caps across `dhinchak`, `clips-agy`, `agpt-ui-20261120-build`, etc.) -> `Checked 13690 mirror placeholders, required paths, workspace layout and document links.` -> `VERDICT: PASS`
+- **Local commits created (not pushed):**
   - `6c0efd7` on `main`: `Add new host/kdg-dev directory placeholders and PROJECT_OVERVIEW.txt summaries` (`1218 files changed, 2411 insertions(+)`)
+  - `e626516` on `main`: `Add actions.md with session results for AI review`
+  - Latest commit: Full recursive placeholder expansion for all directory contents (`13,690` total mirror placeholders validated).
 - **Remote push status:** Not pushed to `origin/main` (held for user review).

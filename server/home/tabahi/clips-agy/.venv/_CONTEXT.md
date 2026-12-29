@@ -1,3 +1,3 @@
 # PLACEHOLDER: .venv
 
-Placeholder for `/home/tabahi/clips-agy/.venv`; generated/dependency/rollback directory omitted.
+Placeholder for `/home/tabahi/clips-agy/.venv`; generated/dependency/git directory omitted.

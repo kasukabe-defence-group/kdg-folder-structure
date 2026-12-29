@@ -1,3 +1,3 @@
 # PLACEHOLDER: work
 
-Placeholder for `/home/tabahi/dhinchak/data/rehearsal/scenarios/offline/work`; deeper contents summarized.
+Placeholder for empty directory `/home/tabahi/dhinchak/data/rehearsal/scenarios/offline/work`.

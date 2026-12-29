@@ -1,3 +1,3 @@
 # PLACEHOLDER: .venv
 
-Placeholder for `/home/tabahi/dhinchak/.venv`; generated/dependency/rollback directory omitted.
+Placeholder for `/home/tabahi/dhinchak/.venv`; generated/dependency/git directory omitted.

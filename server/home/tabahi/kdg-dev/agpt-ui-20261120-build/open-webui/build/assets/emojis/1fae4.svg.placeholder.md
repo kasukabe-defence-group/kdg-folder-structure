@@ -1,0 +1,3 @@
+# PLACEHOLDER: 1fae4.svg
+
+Placeholder for `/home/tabahi/kdg-dev/agpt-ui-20261120-build/open-webui/build/assets/emojis/1fae4.svg`; binary/archive/log/env content omitted.
