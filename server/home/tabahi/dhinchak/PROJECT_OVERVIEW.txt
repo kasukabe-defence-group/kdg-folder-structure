@@ -1,0 +1,9 @@
+# PLACEHOLDER: Project Overview (dhinchak)
+# Project: dhinchak - Self-hosted Dota 2 vertical clip pipeline with web UI
+# Contents:
+# - pyproject.toml, config.yaml, style.yaml, web.yaml: Python >=3.12 package config and pipeline/web settings.
+# - clips/: Core clip processing Python package.
+# - web/: Web interface package and static assets for managing clips.
+# - scripts/, recipes/, labels/, templates/: Automation scripts, recipes, label definitions, and templates.
+# - data/, deploy/, docs/, project-notes/, tests/: Data, deployment, documentation, notes, and pytest tests.
+# - AGENTS.md, CLAUDE.md, actions.md: Agent instructions and workflow notes.

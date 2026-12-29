@@ -1,0 +1,6 @@
+# PLACEHOLDER: Project Overview (kdg-ui)
+# Project: KDG UI (React 19 + Vite + TypeScript frontend)
+# Contents:
+# - package.json, package-lock.json, index.html, vite.config.ts, tsconfig*.json: Vite + React 19 build configuration.
+# - src/, public/: Frontend application source and static assets.
+# - node_modules/: Installed npm dependencies (omitted).

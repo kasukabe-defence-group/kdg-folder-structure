@@ -1,0 +1,4 @@
+# PLACEHOLDER: Project Overview (agpt-latency-20261121-ricb2ycs)
+# Project: AGPT Latency Run / Artifacts (2026-11-21)
+# Contents:
+# - Root-owned directory (drwx------ root:root); contents could not be inspected as non-root user.

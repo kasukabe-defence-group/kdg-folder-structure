@@ -1,0 +1,3 @@
+# PLACEHOLDER: kdg-logo.png
+
+Placeholder for `/home/tabahi/kdg-dev/agpt-ui-20261120-build/dashboard/public/kdg-logo.png`; binary/archive/log content omitted.

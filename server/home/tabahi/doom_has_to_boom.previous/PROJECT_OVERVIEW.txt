@@ -1,0 +1,5 @@
+# PLACEHOLDER: Project Overview (doom_has_to_boom.previous)
+# Project: Soldier Must Die (previous snapshot)
+# Contents:
+# - Earlier copy of doom_has_to_boom (Dec 28, 2026) preserved before subsequent 8-player and keybind updates.
+# - Contains server.js, shared/, public/, sound/, test/, deploy/, README.md, GAME_PLAN.md, and VERSION.

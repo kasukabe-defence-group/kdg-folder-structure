@@ -1,0 +1,7 @@
+# PLACEHOLDER: Project Overview (clips-agy)
+# Project: dhinchak (earlier/variant copy) - Self-hosted Dota 2 vertical clip pipeline
+# Contents:
+# - pyproject.toml, config.yaml, style.yaml: Python package and pipeline/style configuration.
+# - clips/, scripts/, recipes/, labels/, templates/: Clip extraction, processing scripts, labels, and templates.
+# - data/, deploy/, docs/, tests/: Data assets, deployment files, documentation, and pytest suite.
+# - AGENTS.md, CLAUDE.md, actions.md: Agent instructions and workflow notes.

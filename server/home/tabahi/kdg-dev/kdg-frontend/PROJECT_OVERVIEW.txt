@@ -1,0 +1,4 @@
+# PLACEHOLDER: Project Overview (kdg-frontend)
+# Project: KDG Cloud Dashboard Frontend
+# Contents:
+# - cloud-command-center-main/: Canonical React + TanStack Router + Vite + Tailwind frontend application (src/, public/, node_modules/, .output/).

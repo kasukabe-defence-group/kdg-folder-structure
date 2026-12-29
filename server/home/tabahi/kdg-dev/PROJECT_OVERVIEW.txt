@@ -1,0 +1,11 @@
+# PLACEHOLDER: Project Overview (kdg-dev)
+# Project: KDG Cloud Platform (Kasukabe Defence Group)
+# Contents:
+# - kdg-api/: FastAPI backend (auth, Drive/Nextcloud proxy, S3 store, Minecraft manager, Jupyter workspaces, terminal).
+# - kdg-frontend/: Canonical React + TanStack + Vite frontend (cloud-command-center-main).
+# - kdg-ui/: Earlier React 19 + Vite + TypeScript frontend prototype.
+# - minecraft/: Minecraft server data, server registry (servers.json), backups, and rclone config.
+# - workspaces/: Per-user Jupyter/git/drive workspaces (tabahi/, parth/, etc.).
+# - agpt-ui-20261120-build/: Open-WebUI (v0.13.4-slim) + dashboard build and rollback bundle.
+# - agpt-latency-20261121-ricb2ycs/: Root-owned latency/benchmark directory (inaccessible without root).
+# - Top-level docs: DEPLOYMENT.md, KDG_Dashboard_Drive_Documentation.md/.pdf, KDG_SERVER_COMMANDS.md, MINECRAFT_SERVER_GUIDE.md, implementation_plan.md, system_architecture.md, task.md.

@@ -1,0 +1,7 @@
+# PLACEHOLDER: Project Overview (agpt-ui-20261120-build)
+# Project: AGPT UI / Open-WebUI Build & Deployment Bundle (taskId: agpt-ui-20261120)
+# Contents:
+# - Dockerfile, source-manifest.json: Container build definition for ghcr.io/open-webui/open-webui:v0.13.4-slim + Sakuga/dashboard customizations.
+# - dashboard/, open-webui/, tools/, scripts/: Frontend dashboard and Open-WebUI source/build scripts.
+# - logs/, rollback-20261121-220704/, rollback-20261121-222454/, typecheck-baseline/: Build logs, rollback snapshots, and typecheck baselines.
+# - linux-deploy-20261121.tar.gz, linux-source.tar.gz, signup-policy-20261121.tar.gz (placeholders): Deployment archives.

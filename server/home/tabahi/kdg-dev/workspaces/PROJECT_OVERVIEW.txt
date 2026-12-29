@@ -1,0 +1,4 @@
+# PLACEHOLDER: Project Overview (workspaces)
+# Project: KDG User Workspaces (JupyterLab / Git / Drive)
+# Contents:
+# - Per-user workspace directories (e.g. tabahi/, parth/), each containing notebooks/, repos/, drive/, and .kdg/ config.

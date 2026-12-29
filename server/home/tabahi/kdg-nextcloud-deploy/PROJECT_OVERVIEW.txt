@@ -1,0 +1,7 @@
+# PLACEHOLDER: Project Overview (kdg-nextcloud-deploy)
+# Project: KDG Nextcloud Bootstrap Bundle
+# Contents:
+# - compose.yaml, nextcloud.yml: Docker Compose configuration for Nextcloud 35.0.2 Apache, MariaDB 11.8, Redis 8.8.4 Alpine, and Traefik /drive/ routing.
+# - install.sh: Bootstrap installation script (generates initial DB/Redis/admin credentials).
+# - apache/: Low-concurrency Apache prefork configuration.
+# - README.md: Resource caps and storage path (/srv/kdg/nextcloud/data) documentation.

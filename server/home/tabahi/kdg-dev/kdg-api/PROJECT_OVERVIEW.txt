@@ -1,0 +1,7 @@
+# PLACEHOLDER: Project Overview (kdg-api)
+# Project: KDG Cloud Backend API (FastAPI / Python)
+# Contents:
+# - app/: FastAPI routers and modules (main.py, auth, apikeys, audit, docker_readonly, terminal, userusage, s3store, minecraft, mcbackup, playit, workspaces, jupyter_proxy, drive/).
+# - requirements.txt, .venv/: Python dependencies and virtual environment (omitted).
+# - kdg-*.json / kdg-audit.jsonl: Auth, session, API key, user map, and audit state placeholders.
+# - kdg-cache/, kdg-s3/: Preview cache and local S3 object storage placeholders.

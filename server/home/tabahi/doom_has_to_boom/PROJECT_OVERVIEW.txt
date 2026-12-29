@@ -1,0 +1,10 @@
+# PLACEHOLDER: Project Overview (doom_has_to_boom)
+# Project: Soldier Must Die (soldier-must-die v1.0.0) - 1-8 player first-person maze horror shooter with bots
+# Contents:
+# - server.js, lan.js, package.json, VERSION: Node.js (>=20) + WebSocket (ws) game server and LAN helper.
+# - shared/: Shared game rules, constants, match state, and maze generation (constants.js, match.js, maze.js).
+# - public/: Browser client (index.html, style.css, Three.js 3D/audio/HUD/character/weapon JS modules in js/, img/, models/).
+# - sound/: Audio assets (WAV files represented as placeholders).
+# - test/: Node test runner suites (rules.test.js, online.test.js).
+# - deploy/: Deployment and automated testing script (testing.mjs).
+# - README.md, GAME_PLAN.md, Play Soldier Must Die.bat: Documentation and Windows launcher.

@@ -1,0 +1,7 @@
+# PLACEHOLDER: Project Overview (minecraft)
+# Project: KDG Minecraft Server Manager Data
+# Contents:
+# - servers.json: Registered Minecraft server metadata placeholder.
+# - data/: Per-server world and runtime directories (e.g. kdg-smp-bcf0bb/).
+# - backups/: Server backup archives and pre-restore snapshots.
+# - .kdg-backup/: Backup settings and rclone configuration placeholders.

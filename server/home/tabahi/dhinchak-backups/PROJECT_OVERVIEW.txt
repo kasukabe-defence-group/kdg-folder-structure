@@ -1,0 +1,4 @@
+# PLACEHOLDER: Project Overview (dhinchak-backups)
+# Project: dhinchak - Backup storage
+# Contents:
+# - Backup archives and snapshots for the dhinchak Dota 2 vertical clip pipeline.

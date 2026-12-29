@@ -1,0 +1,11 @@
+# PLACEHOLDER: Home Directory Overview (/home/tabahi)
+# Project: KDG Cloud Server & Personal Projects Host
+# Contents:
+# - kdg-dev/: Main KDG Cloud platform (FastAPI backend, React/TanStack frontend, Minecraft server manager, workspaces, and build/UI snapshots).
+# - kdg-nextcloud-deploy/: Nextcloud 35.0.2 + MariaDB + Redis Docker Compose deployment bundle for KDG Drive.
+# - doom_has_to_boom/: "Soldier Must Die" (v1.0.0) - 1-8 player first-person maze horror shooter (Node.js, WebSockets, Three.js).
+# - doom_has_to_boom.previous/: Previous snapshot of the doom_has_to_boom project.
+# - dhinchak/: "dhinchak" - Self-hosted Dota 2 vertical clip pipeline (Python >=3.12, clips, web UI, scripts, templates, tests).
+# - dhinchak-backups/: Backup archives for the dhinchak project.
+# - clips-agy/: Earlier/variant copy of the dhinchak Dota 2 vertical clip pipeline (without web/).
+# - Top-level backup archives (.tar.gz/.zip placeholders), install scripts, and manual logs.
