@@ -1,13 +1,14 @@
 {
   "purpose": "LLM context and descriptive filesystem placeholders only",
-  "reconstructedOn": "2026-11-13",
+  "reconstructedOn": "2026-12-29",
   "liveFilesystemVerified": false,
-  "serverStateAtPreparation": "reported offline",
+  "serverStateAtPreparation": "updated from read-only host inspection on 2026-12-29",
   "evidence": [
     "Prior KDG deployment conversation and command results",
     "PROGRESS_HANDOFF_2026-11-12.md in the local working directory",
     "Saved local backend and frontend source copies",
-    "Local server-home installation scripts"
+    "Local server-home installation scripts",
+    "Read-only filesystem inspection of /home/tabahi and /home/tabahi/kdg-dev on 2026-12-29"
   ],
   "pathPrefix": "server/ represents the Linux filesystem root /",
   "runtimeDirectories": "Conditional structure; current contents and existence are not verified",

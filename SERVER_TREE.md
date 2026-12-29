@@ -1,6 +1,6 @@
 # Recorded server directory map
 
-Prepared 2026-11-13, offline. This is a **selected path map**, not a complete live listing. The mirror in `server/` contains placeholders only. `_CONTEXT.md` files are repository notes and are not real-server files.
+Prepared 2026-11-13 (offline) and updated 2026-12-29 via read-only inspection of `/home/tabahi` and `/home/tabahi/kdg-dev`. This is a **selected path map**, not a complete live listing. The mirror in `server/` contains placeholders only. `_CONTEXT.md` and `PROJECT_OVERVIEW.txt` files are repository notes and are not real-server files.
 
 ## Application and data paths
 
@@ -8,9 +8,25 @@ Prepared 2026-11-13, offline. This is a **selected path map**, not a complete li
 /home/tabahi/
 ├── .nvm/versions/node/v26.13.0/                 # previously used build runtime
 ├── kdg-ui-pre-glass-20261112.tar.gz            # recorded snapshot, contents omitted
+├── install-kdg-nextcloud-cron.sh               # Nextcloud cron setup script
+├── clips-agy/                                  # dhinchak variant (Dota 2 vertical clip pipeline)
+├── dhinchak/                                   # dhinchak Dota 2 vertical clip pipeline + web UI
+├── dhinchak-backups/                           # dhinchak backup archives
+├── doom_has_to_boom/                           # Soldier Must Die (1-8p maze horror shooter)
+├── doom_has_to_boom.previous/                  # prior snapshot of doom_has_to_boom
+├── kdg-nextcloud-deploy/                       # Nextcloud 35.0.2 + MariaDB + Redis Compose bundle
 └── kdg-dev/
+    ├── DEPLOYMENT.md
+    ├── KDG_Dashboard_Drive_Documentation.md
+    ├── KDG_Dashboard_Drive_Documentation.pdf
     ├── KDG_SERVER_COMMANDS.md
     ├── MINECRAFT_SERVER_GUIDE.md
+    ├── implementation_plan.md
+    ├── system_architecture.md
+    ├── task.md
+    ├── agpt-ui-20261120-build/                 # Open-WebUI v0.13.4-slim + dashboard build bundle
+    ├── agpt-latency-20261121-ricb2ycs/         # root-owned (drwx------), contents uninspected
+    ├── kdg-ui/                                 # earlier React 19 + Vite + TypeScript frontend
     ├── kdg-api/
     │   ├── .venv/                            # installed environment omitted
     │   ├── requirements.txt
